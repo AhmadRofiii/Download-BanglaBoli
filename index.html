@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BANGLABOLI - নির্ভুল বাংলা ভয়েস টাইপিং</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #00ff88;
+            --primary-glow: rgba(0, 255, 136, 0.4);
+            --bg-dark: #070b11;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.08);
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        /* --- BACKGROUND DECORATION --- */
+        .orb {
+            position: fixed;
+            width: 50vw;
+            height: 50vw;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0, 255, 136, 0.08) 0%, transparent 70%);
+            z-index: -1;
+            filter: blur(80px);
+        }
+        .orb-1 { top: -20%; left: -10%; }
+        .orb-2 { bottom: -20%; right: -10%; }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        /* --- HERO SECTION --- */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0, 255, 136, 0.1);
+            color: var(--primary);
+            padding: 8px 20px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid rgba(0, 255, 136, 0.2);
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff 30%, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-sub {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        /* --- BUTTON --- */
+        .download-btn {
+            background: var(--primary);
+            color: #000;
+            font-size: 1.25rem;
+            font-weight: 700;
+            padding: 20px 50px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.4s;
+            box-shadow: 0 10px 30px var(--primary-glow);
+            text-decoration: none;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px var(--primary-glow);
+            background: #fff;
+        }
+
+        /* --- GRID --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 40px 30px;
+            border-radius: 24px;
+            text-align: left;
+            backdrop-filter: blur(10px);
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* --- TRUST SECTION --- */
+        .trust-box {
+            margin-top: 60px;
+            background: linear-gradient(rgba(0, 255, 136, 0.05), transparent);
+            border: 1px solid rgba(0, 255, 136, 0.1);
+            padding: 40px;
+            border-radius: 30px;
+        }
+
+        footer {
+            margin-top: 100px;
+            padding-bottom: 40px;
+            color: rgba(255,255,255,0.2);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="container">
+        <div class="badge">
+            <i class="ri-shield-check-fill"></i> Verified & Secure Windows App
+        </div>
+        
+        <h1>BANGLABOLI</h1>
+        <p class="hero-sub">
+            আপনার কথাকে নির্ভুল বাংলায় টেক্সট-এ রূপান্তর করুন। উইন্ডোজের জন্য সবথেকে সহজ ভয়েস টাইপিং টুল।
+        </p>
+
+        <div style="margin-bottom: 60px;">
+            <button class="download-btn" onclick="startDownload()">
+                <i class="ri-download-fill"></i> বিনামূল্যে ডাউনলোড করুন
+            </button>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>কিভাবে ব্যবহার করবেন?</h3>
+                <p>যেকোনো জায়গায় টাইপ করতে কিবোর্ডের <span class="highlight">Win + ALT একসাথে চেপে ধরে রাখুন</span> এবং বাংলায় কথা বলুন।</p>
+            </div>
+
+            <div class="card">
+                <h3>নিরাপত্তা নিয়ে নিশ্চিন্ত থাকুন</h3>
+                <p>আমরা সফটওয়্যারটি ফ্রিতে দেওয়ার জন্য গুগল ড্রাইভ বা গিটহাবে হোস্ট করেছি। এটি কোনো ভাইরাস নয়, আপনার কম্পিউটারের জন্য ১০০% সুরক্ষিত।</p>
+            </div>
+        </div>
+
+        <div class="trust-box">
+            <h4>আপনার সুরক্ষা আমাদের কাছে মূল্যবান</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 800px; margin: 15px auto;">
+                ডাউনলোড বা ইনস্টল করার সময় ব্রাউজার বা উইন্ডোজ প্রোটেকশন একটি সতর্কতা (Warning) দেখাতে পারে। এটি কেবল একটি সাধারণ নিরাপত্তা প্রোটোকল। নিশ্চিন্ত মনে <b>"Keep"</b> বা <b>"Run Anyway"</b> ক্লিক করুন।
+            </p>
+        </div>
+
+        <footer>
+            &copy; 2026 Banglaboli Software. All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        function startDownload() {
+            const link = document.createElement('a');
+            // আপনার দেওয়া নতুন লিঙ্কটি এখানে আপডেট করা হয়েছে
+            link.href = "https://github.com/AhmadRofiii/Download-BanglaBoli/releases/download/v1.0/BanglaBoli.exe";
+            link.setAttribute('download', 'BanglaBoli.exe');
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+
+</body>
+</html>
